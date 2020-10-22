@@ -22,3 +22,4 @@ ManagedDomain brum.wiki www.brum.wiki
     SSLEngine on
 </VirtualHost>
 ```
+samotná stránka je na `/var/www/html/index.html`
