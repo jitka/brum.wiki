@@ -7,6 +7,7 @@ https://vpsadmin.vpsfree.cz/ -> vps -> id
 v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 
 ### homepage
+https://ubuntu.com/tutorials/install-and-configure-apache#2-installing-apache
 
 `/etc/httpd/conf.d/homepage.conf`
 
