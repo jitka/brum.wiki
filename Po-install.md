@@ -8,7 +8,13 @@ nastavit dvořáka
 přihlásit se do firexu a githubu
 
 
-### instalace
 ```
 sudo apt update & sudo apt upgrade
 ```
+snap
+youtube music desktop
+
+* choose hostname ```hostnamectl set-hostname kren```
+* add ssh-keygen && cat ~/.ssh/id_rsa.pub key to github
+* settings -> user -> fingerprint
+* setting -> appereance -> dark
