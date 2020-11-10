@@ -18,3 +18,9 @@ youtube music desktop
 * add ssh-keygen && cat ~/.ssh/id_rsa.pub key to github
 * settings -> user -> fingerprint
 * setting -> appereance -> dark
+
+sudo apt install 
+docker.io git tilix 
+
+TODO
+vim git  htop tldr chromium datovka mc ack gimp
