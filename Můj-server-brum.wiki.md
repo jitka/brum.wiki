@@ -7,7 +7,7 @@ heslo a virtuální konzole:
 https://vpsadmin.vpsfree.cz/ -> vps -> id 
 
 ```
-apt install git docker-compose
+apt install git docker-compose vim
 mkdir git && cd git
 git clone git@github.com:jitka/brum.git
 cd && rm -r .bashrc .gitconfig .vimrc
