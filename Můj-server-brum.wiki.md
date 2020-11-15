@@ -16,7 +16,9 @@ v env jsem měnila:
 * postgre password 
 * SELF_URL_PATH IP
 * HTTP_PORT=8280
+
 TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
+
 v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 
 ### homepage
