@@ -23,6 +23,7 @@ docker-compose down && docker-compose up &
 ```
 TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
 
+po rozchození homepage lze [nastavit ssl](https://git.tt-rss.org/fox/ttrss-docker-compose/wiki#using-ssl-with-letsencrypt)
 
 v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 
