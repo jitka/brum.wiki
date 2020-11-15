@@ -56,7 +56,7 @@ certbot certonly --agree-tos --email jitka@ucw.cz --webroot -w /var/lib/letsencr
 [návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
 v env jsem měnila:
 * postgre password 
-* SELF_URL_PATH=http://brum.wiki:8280/tt-rss
+* SELF_URL_PATH=http://37.205.14.245:8280/tt-rss
 * HTTP_PORT=8280
 
 ```
@@ -64,7 +64,9 @@ docker-compose down && docker-compose up &
 ```
 TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
 
+v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
+
 [nastavit ssl](https://git.tt-rss.org/fox/ttrss-docker-compose/wiki#using-ssl-with-letsencrypt)
 přihlásit je jako `admin` `password`, změnit heslo, vytvořit uživatele `jitka`
 
-v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
+
