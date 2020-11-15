@@ -32,4 +32,9 @@ steam
 pycharm
 slack
 
+```
+cd && rm -r .bashrc .gitconfig .vimrc .ideavimrc
+for i in bashrc gitconfig vimrc ideavimrc; do ln -s /home/jitka/git/doupe/linux/jitka-configs/.$i .$i; done
+```
+
 
