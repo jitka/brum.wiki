@@ -7,8 +7,10 @@ ssh root@brum.wiki
 heslo a virtuální konzole:
 https://vpsadmin.vpsfree.cz/ -> vps -> id 
 
+```
 apt install git docker-compose
 mkdir git && cd git
+```
 
 ### tiny-tiny-rss
 [návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
