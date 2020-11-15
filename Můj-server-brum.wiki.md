@@ -19,7 +19,7 @@ v env jsem měnila:
 * HTTP_PORT=8280
 
 ```
-docker-compose down && docker-compose up
+docker-compose down && docker-compose up &
 ```
 TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
 
@@ -32,7 +32,9 @@ v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 vim /var/www/html/index.html
 ```
 [letsencrypt](https://linuxize.com/post/secure-apache-with-let-s-encrypt-on-debian-10/)
-
+```
+certbot certonly --agree-tos --email jitka@ucw.cz --webroot -w /var/lib/letsencrypt/ -d brum.wiki -d www.brum.wiki
+```
 
 
 [apache+letsencrypt](https://www.root.cz/clanky/apache-pridava-podporu-let-s-encrypt-pro-https-staci-jeden-radek-konfigurace/)
