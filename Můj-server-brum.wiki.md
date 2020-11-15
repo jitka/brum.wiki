@@ -35,24 +35,34 @@ vim /var/www/html/index.html
 ```
 certbot certonly --agree-tos --email jitka@ucw.cz --webroot -w /var/lib/letsencrypt/ -d brum.wiki -d www.brum.wiki
 ```
-
-
-[apache+letsencrypt](https://www.root.cz/clanky/apache-pridava-podporu-let-s-encrypt-pro-https-staci-jeden-radek-konfigurace/)
-
-
-https://ubuntu.com/tutorials/install-and-configure-apache#2-installing-apache
-
-`/etc/httpd/conf.d/homepage.conf`
-
+`vim /etc/apache2/sites-available/brum.wiki.conf`
 ```
-ManagedDomain brum.wiki www.brum.wiki
+<VirtualHost *:80> 
+  ServerName brum.wiki
+  ServerAlias www.brum.wiki
+
+  Redirect permanent / https://brum.wiki/
+</VirtualHost>
 
 <VirtualHost *:443>
-    ServerName www.brum.wiki
-    ServerAlias brum.wiki
-    Protocols h2 http/1.1
+  ServerName brum.wiki
+  ServerAlias www.brum.wiki
 
-    SSLEngine on
+  Protocols h2 http/1.1
+
+  <If "%{HTTP_HOST} == 'www.brum.wiki'">
+    Redirect permanent / https://brum.wiki/
+  </If>
+
+  DocumentRoot /var/www/brum.wiki/public_html
+  ErrorLog ${APACHE_LOG_DIR}/brum.wiki-error.log
+  CustomLog ${APACHE_LOG_DIR}/brum.wiki-access.log combined
+
+  SSLEngine On
+  SSLCertificateFile /etc/letsencrypt/live/brum.wiki/fullchain.pem
+  SSLCertificateKeyFile /etc/letsencrypt/live/brum.wiki/privkey.pem
+
+  # Other Apache Configuration
+
 </VirtualHost>
 ```
-samotná stránka je na `/var/www/html/index.html`
