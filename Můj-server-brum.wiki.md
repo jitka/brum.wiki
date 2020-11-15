@@ -1,4 +1,5 @@
-* ip adress `37.205.14.245` 
+* ip adress `37.205.14.245`
+* playground `185.8.164.23`
 * hostaname **zazvor**
 ```
 ssh root@37.205.14.245
@@ -6,7 +7,12 @@ ssh root@37.205.14.245
 heslo a virtuální konzole:
 https://vpsadmin.vpsfree.cz/ -> vps -> id 
 
+apt install git docker-compose
+mkdir git && cd git
+
 ### tiny-tiny-rss
+[návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
+v env jsem měnila root password a v SELF_URL_PATH IP
 v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 
 ### homepage
