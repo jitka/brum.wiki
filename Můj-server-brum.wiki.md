@@ -1,5 +1,4 @@
 * ip adress `37.205.14.245`
-* playground `185.8.164.23`
 * hostaname **zazvor**
 ```
 ssh root@brum.wiki
