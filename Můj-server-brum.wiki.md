@@ -1,4 +1,5 @@
-ip adress `37.205.14.245`
+* ip adress `37.205.14.245` 
+* hostaname **zazvor**
 ```
 ssh root@37.205.14.245
 ```
