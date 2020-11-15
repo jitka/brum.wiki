@@ -12,7 +12,10 @@ mkdir git && cd git
 
 ### tiny-tiny-rss
 [návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
-v env jsem měnila root password a v SELF_URL_PATH IP
+v env jsem měnila:
+* postgre password 
+* SELF_URL_PATH IP
+* HTTP_PORT=8280
 v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
 
 ### homepage
