@@ -11,22 +11,6 @@ apt install git docker-compose
 mkdir git && cd git
 ```
 
-### tiny-tiny-rss
-[návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
-v env jsem měnila:
-* postgre password 
-* SELF_URL_PATH IP
-* HTTP_PORT=8280
-
-```
-docker-compose down && docker-compose up &
-```
-TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
-
-po rozchození homepage lze [nastavit ssl](https://git.tt-rss.org/fox/ttrss-docker-compose/wiki#using-ssl-with-letsencrypt)
-
-v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
-
 ### homepage
 [appache](https://linuxize.com/post/how-to-install-apache-on-debian-10/) část o firewal ignoruju
 ```
@@ -67,3 +51,19 @@ certbot certonly --agree-tos --email jitka@ucw.cz --webroot -w /var/lib/letsencr
 
 </VirtualHost>
 ```
+
+### tiny-tiny-rss
+[návod](https://git.tt-rss.org/fox/ttrss-docker-compose/src/static-dockerhub/README.md)
+v env jsem měnila:
+* postgre password 
+* SELF_URL_PATH=http://brum.wiki:8280/tt-rss
+* HTTP_PORT=8280
+
+```
+docker-compose down && docker-compose up &
+```
+TODO [spouštění přes systemd](https://community.hetzner.com/tutorials/docker-compose-as-systemd-service)
+
+po rozchození homepage lze [nastavit ssl](https://git.tt-rss.org/fox/ttrss-docker-compose/wiki#using-ssl-with-letsencrypt)
+
+v tuto chvílí běží [zde](http://37.205.14.245:8280/tt-rss/)
