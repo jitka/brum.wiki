@@ -11,7 +11,7 @@ apt install git docker-compose
 mkdir git && cd git
 git clone git@github.com:jitka/brum.git
 cd && rm -r .bashrc .gitconfig .vimrc
-for i in bashrc gitconfig vimrc ideavimrc; do ln -s $HOME/git/brum/configs/.$i .$i; done
+for i in bashrc gitconfig vimrc; do ln -s $HOME/git/brum/configs/.$i .$i; done
 ```
 
 ### homepage
