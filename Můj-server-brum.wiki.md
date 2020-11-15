@@ -2,7 +2,7 @@
 * playground `185.8.164.23`
 * hostaname **zazvor**
 ```
-ssh root@37.205.14.245
+ssh root@brum.wiki
 ```
 heslo a virtuální konzole:
 https://vpsadmin.vpsfree.cz/ -> vps -> id 
