@@ -1,5 +1,7 @@
-ip adress 37.205.14.245
-
+ip adress `37.205.14.245`
+```
+ssh root@37.205.14.245
+```
 heslo a virtuální konzole:
 https://vpsadmin.vpsfree.cz/ -> vps -> id 
 
